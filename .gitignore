@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual envs
+.venv/
+env/
+venv/
+
+# Editors/OS
+.DS_Store
+.idea/
+.vscode/
+
+# Checkpoints and large artifacts
+*.pth
+*.pt
+loss_curve.png
+recall_precision.png
+
+# Local data caches/logs
+*.log
+*.tmp
+*.cache/
+
+# Do not commit datasets or external mounts
+data/
+datasets/
+outputs/
+
